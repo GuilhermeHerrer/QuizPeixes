@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Peixes e Vida Marinha</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Tambaquiz</h1>
+    </header>
+    <main class="quiz-section">
+      <form >
+        <h1>Quiz de Peixes e Vida Marinha</h1>
+        <section class="questoes">
+          <h3>1. Qual destes animais é um peixe?</h3>
+          <label
+            ><input
+              type="radio"
+              name="q1"
+              value="A"
+              onclick="desabilitarOptions('q1'), playSound()"
+              required
+            />
+            A) Baleia</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q1"
+              value="B"
+              onclick="desabilitarOptions('q1'), playSound()"
+              required
+            />
+            B) Golfinho</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q1"
+              value="C"
+              onclick="desabilitarOptions('q1'), playSound()"
+              required
+            />
+            C) Tubarão</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q1"
+              value="D"
+              onclick="desabilitarOptions('q1'), playSound()"
+              required
+            />
+            D) Polvo</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q1"
+              value="E"
+              onclick="desabilitarOptions('q1'), playSound()"
+              required
+            />
+            E) Pinguim</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>
+            2. Os peixes respiram principalmente através de qual estrutura?
+          </h3>
+          <label
+            ><input
+              type="radio"
+              name="q2"
+              value="A"
+              onclick="desabilitarOptions('q2'), playSound()"
+              required
+            />
+            A) Pulmões</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q2"
+              value="B"
+              onclick="desabilitarOptions('q2'), playSound()"
+              required
+            />
+            B) Brânquias</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q2"
+              value="C"
+              onclick="desabilitarOptions('q2'), playSound()"
+              required
+            />
+            C) Estômago</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q2"
+              value="D"
+              onclick="desabilitarOptions('q2'), playSound()"
+              required
+            />
+            D) Pele</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q2"
+              value="E"
+              onclick="desabilitarOptions('q2'), playSound()"
+              required
+            />
+            E) Nadadeiras</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>3. Qual desses é um peixe de água doce?</h3>
+          <label
+            ><input
+              type="radio"
+              name="q3"
+              value="A"
+              onclick="desabilitarOptions('q3'), playSound()"
+              required
+            />
+            A) Sardinha</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q3"
+              value="B"
+              onclick="desabilitarOptions('q3'), playSound()"
+              required
+            />
+            B) Salmão</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q3"
+              value="C"
+              onclick="desabilitarOptions('q3'), playSound()"
+              required
+            />
+            C) Tilápia</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q3"
+              value="D"
+              onclick="desabilitarOptions('q3'), playSound()"
+              required
+            />
+            D) Bacalhau</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q3"
+              value="E"
+              onclick="desabilitarOptions('q3'), playSound()"
+              required
+            />
+            E) Cavalo-marinho</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>
+            4. Qual característica é exclusiva dos tubarões em relação à maioria
+            dos peixes ósseos?
+          </h3>
+          <label
+            ><input
+              type="radio"
+              name="q4"
+              value="A"
+              onclick="desabilitarOptions('q4'), playSound()"
+              required
+            />
+            A) Nadadeiras</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q4"
+              value="B"
+              onclick="desabilitarOptions('q4'), playSound()"
+              required
+            />
+            B) Esqueleto cartilaginoso</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q4"
+              value="C"
+              onclick="desabilitarOptions('q4'), playSound()"
+              required
+            />
+            C) Escamas</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q4"
+              value="D"
+              onclick="desabilitarOptions('q4'), playSound()"
+              required
+            />
+            D) Boca com dentes</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q4"
+              value="E"
+              onclick="desabilitarOptions('q4'), playSound()"
+              required
+            />
+            E) Nado rápido</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>5. Qual destes animais não é um peixe?</h3>
+          <label
+            ><input
+              type="radio"
+              name="q5"
+              value="A"
+              onclick="desabilitarOptions('q5'), playSound()"
+              required
+            />
+            A) Cavalo-marinho</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q5"
+              value="B"
+              onclick="desabilitarOptions('q5'), playSound()"
+              required
+            />
+            B) Enguia</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q5"
+              value="C"
+              onclick="desabilitarOptions('q5'), playSound()"
+              required
+            />
+            C) Arraia</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q5"
+              value="D"
+              onclick="desabilitarOptions('q5'), playSound()"
+              required
+            />
+            D) Estrela-do-mar</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q5"
+              value="E"
+              onclick="desabilitarOptions('q5'), playSound()"
+              required
+            />
+            E) Atum</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>
+            6. Qual dessas espécies é conhecida por realizar migração
+            reprodutiva do mar para os rios?
+          </h3>
+          <label
+            ><input
+              type="radio"
+              name="q6"
+              value="A"
+              onclick="desabilitarOptions('q6'), playSound()"
+              required
+            />
+            A) Tainha</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q6"
+              value="B"
+              onclick="desabilitarOptions('q6'), playSound()"
+              required
+            />
+            B) Lambari</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q6"
+              value="C"
+              onclick="desabilitarOptions('q6'), playSound()"
+              required
+            />
+            C) Salmão</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q6"
+              value="D"
+              onclick="desabilitarOptions('q6'), playSound()"
+              required
+            />
+            D) Tilápia</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q6"
+              value="E"
+              onclick="desabilitarOptions('q6'), playSound()"
+              required
+            />
+            E) Robalo</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>7. Qual é o maior peixe do mundo?</h3>
+          <label
+            ><input
+              type="radio"
+              name="q7"
+              value="A"
+              onclick="desabilitarOptions('q7'), playSound()"
+              required
+            />
+            A) Tubarão-branco</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q7"
+              value="B"
+              onclick="desabilitarOptions('q7'), playSound()"
+              required
+            />
+            B) Tubarão-baleia</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q7"
+              value="C"
+              onclick="desabilitarOptions('q7'), playSound()"
+              required
+            />
+            C) Atum-azul</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q7"
+              value="D"
+              onclick="desabilitarOptions('q7'), playSound()"
+              required
+            />
+            D) Mero</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q7"
+              value="E"
+              onclick="desabilitarOptions('q7'), playSound()"
+              required
+            />
+            E) Arraia-jamanta</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>
+            8. Os recifes de corais são fundamentais para a vida marinha porque…
+          </h3>
+          <label
+            ><input
+              type="radio"
+              name="q8"
+              value="A"
+              onclick="desabilitarOptions('q8'), playSound()"
+              required
+            />
+            A) São feitos de rochas vulcânicas.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q8"
+              value="B"
+              onclick="desabilitarOptions('q8'), playSound()"
+              required
+            />
+            B) Fornecem abrigo e alimento para diversas espécies.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q8"
+              value="C"
+              onclick="desabilitarOptions('q8'), playSound()"
+              required
+            />
+            C) Produzem petróleo natural.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q8"
+              value="D"
+              onclick="desabilitarOptions('q8'), playSound()"
+              required
+            />
+            D) São apenas depósitos de conchas.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q8"
+              value="E"
+              onclick="desabilitarOptions('q8'), playSound()"
+              required
+            />
+            E) Servem de barreira contra tubarões.</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>9. O peixe-lua (Mola mola) é conhecido por…</h3>
+          <label
+            ><input
+              type="radio"
+              name="q9"
+              value="A"
+              onclick="desabilitarOptions('q9'), playSound()"
+              required
+            />
+            A) Viver apenas em rios amazônicos.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q9"
+              value="B"
+              onclick="desabilitarOptions('q9'), playSound()"
+              required
+            />
+            B) Ser o menor peixe do oceano.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q9"
+              value="C"
+              onclick="desabilitarOptions('q9'), playSound()"
+              required
+            />
+            C) Ser um dos peixes mais pesados do mundo.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q9"
+              value="D"
+              onclick="desabilitarOptions('q9'), playSound()"
+              required
+            />
+            D) Produzir veneno mortal.</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q9"
+              value="E"
+              onclick="desabilitarOptions('q9'), playSound()"
+              required
+            />
+            E) Não ter ossos.</label
+          ><br />
+        </section>
+
+        <section class="questoes">
+          <h3>
+            10. Em ecossistemas marinhos, quem ocupa o topo da cadeia alimentar?
+          </h3>
+          <label
+            ><input
+              type="radio"
+              name="q10"
+              value="A"
+              onclick="desabilitarOptions('q10'), playSound()"
+              required
+            />
+            A) Plâncton</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q10"
+              value="B"
+              onclick="desabilitarOptions('q10'), playSound()"
+              required
+            />
+            B) Sardinha</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q10"
+              value="C"
+              onclick="desabilitarOptions('q10'), playSound()"
+              required
+            />
+            C) Tubarão</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q10"
+              value="D"
+              onclick="desabilitarOptions('q10'), playSound()"
+              required
+            />
+            D) Coral</label
+          ><br />
+          <label
+            ><input
+              type="radio"
+              name="q10"
+              value="E"
+              onclick="desabilitarOptions('q10'), playSound()"
+              required
+            />
+            E) Cavalo-marinho</label
+          ><br />
+        </section>
+      <section id="resultado"></section>
+        <button type="button" id="submitQuizID" onclick="submitQuiz()">
+          Enviar Respostas
+        </button>
+        <button type="button" id="resetButton" onclick="resetQuiz()" disabled>
+          Responder Novamente
+        </button>
+      </form>
+
+      <audio src="audios/acertar3.mp3" id="acertar3" preload="auto"></audio>
+      <audio src="audios/acertar6.mp3" id="acertar6" preload="auto"></audio>
+      <audio src="audios/acertar9.mp3" id="acertar9" preload="auto"></audio>
+      <audio src="audios/acertarTudo.mp3" id="acertarTudo" preload="auto"></audio>
+      <audio src="som/seleciona.mp3" id="selecionaSom" preload="auto"></audio>
+      <audio src="audios/errarTudo.mp3" id="errarTudo" preload="auto"></audio>
+
+
+      <script src="script.js"></script>
+    </main>
+  </body>
+</html>
